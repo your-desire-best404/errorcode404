@@ -9,9 +9,11 @@ Accept-Language: en-US,en;q=0.9,bn;q=0.8
 Cache-Control: no-cache
 Connection: keep-alive
 Content-Type: application/x-www-form-urlencoded; charset=UTF-8
+Cookie: PHPSESSID=afsgfkmh7s6243t97vudov88rb
 Origin: https://amc.eshiksaems.com
+Pragma: no-cache
 Referer: https://amc.eshiksaems.com/Result-Enquiry-Center
-User-Agent: YOUR_USER_AGENT
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 X-Requested-With: XMLHttpRequest
 """
 
