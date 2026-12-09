@@ -1,6 +1,6 @@
 import requests
 
-URL = "YOUR_REQUEST_URL"
+URL = "https://amc.eshiksaems.com/controller_student_module.php"
 
 RAW_HEADERS = """
 Accept: */*
