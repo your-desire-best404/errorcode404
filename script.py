@@ -13,8 +13,14 @@ Cookie: PHPSESSID=afsgfkmh7s6243t97vudov88rb
 Origin: https://amc.eshiksaems.com
 Pragma: no-cache
 Referer: https://amc.eshiksaems.com/Result-Enquiry-Center
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-origin
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 X-Requested-With: XMLHttpRequest
+sec-ch-ua: "Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
 """
 
 def parse_raw_headers(raw):
